@@ -3,7 +3,7 @@ layout: project
 title: Wind Turbine Blade Design
 description: MAE 4272 Wind Turbine Blade Design, Testing, and Analysis
 technologies: [LabView VI, XFLR5, MATLAB, Fusion]
-image: /assets/images/wind-turbine-blade-CAD.png
+image: /assets/images/wind-turbine-blade-power-curves.jpg
 ---
 **Project Overview** The final project for MAE 4272 Fluids and Heat Transfer Laboratory was to design and test the blades of a small-scale wind turbine. Throughout the semester, several labs leading up to this project had provided a deeper understanding of airfoils and fluid flow through an experimental lens. These included building a pressure transducer and building a LabView Virtual Instrument (VI) to measure wind velocity from a pitot-static tube, generating power curves from testing a small-scale wind turbine in a wind tunnel, and developing an engineering model to estimate aerodynamic and structural loads on a wind turbine. The goal of the final project was to combine this accumulated knowledge to design, test, and analyze a blade from start to finish. 
 
